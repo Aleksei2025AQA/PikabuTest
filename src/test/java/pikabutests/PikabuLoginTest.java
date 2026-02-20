@@ -127,7 +127,7 @@ public class PikabuLoginTest {
         try {
             submitButton.click();
         } catch (ElementClickInterceptedException e) {
-            System.out.println("Обычный клик перехвачен, пробуем через JS");
+            System.out.println("Обычный клик не сработал, пробуем через JS");
             JavascriptExecutor js = (JavascriptExecutor) driver;
             js.executeScript("arguments[0].click();", submitButton);
         }
